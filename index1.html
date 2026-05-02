@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery ảnh</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 20px 0;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 300px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Bộ sưu tập ảnh</h1>
+
+    <div class="gallery">
+        <img src="images/z7783524443758_17ddd75f91c5b9a0ecf2286793eda1a6.jpg" alt="Ảnh 1">
+        <img src="images/z7783524467857_341d34eff2e526f2c368b188d4bda2cf.jpg" alt="Ảnh 2">
+        <img src="images/z7783524501511_29b92c9c823943221333449678df3dae.jpg" alt="Ảnh 3">
+    </div>
+
+</body>
+</html>
